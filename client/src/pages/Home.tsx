@@ -74,8 +74,8 @@ export default function Home() {
 
       {/* ABOUT SECTION */}
       <Section id="about" title="About Me">
-        <div className="grid md:grid-cols-2 gap-12 items-center">
-          <div className="space-y-6 text-lg md:text-xl text-muted-foreground leading-relaxed">
+        <div className="grid md:grid-cols-12 gap-12 items-center">
+          <div className="md:col-span-7 space-y-6 text-lg md:text-xl text-muted-foreground leading-relaxed">
             <p>
               I am a passionate developer with a strong foundation in modern web technologies. 
               My journey involves solving complex problems through elegant code and intuitive design.
@@ -96,26 +96,45 @@ export default function Home() {
             </div>
           </div>
           
-          {/* Aesthetic decorative element */}
-          <div className="relative hidden md:block h-full min-h-[400px]">
-            <div className="absolute inset-0 bg-gradient-to-tr from-accent/20 to-transparent rounded-3xl transform rotate-3" />
-            <div className="absolute inset-0 bg-card border border-border rounded-3xl shadow-2xl p-8 flex flex-col justify-between">
-              <div className="space-y-4">
-                <div className="w-12 h-12 rounded-full bg-muted flex items-center justify-center">
-                  <Code2 className="w-6 h-6 text-foreground" />
+          <div className="md:col-span-5 flex flex-col gap-6">
+            {/* Portrait Image */}
+            <motion.div 
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.8 }}
+              className="relative aspect-[4/5] w-full max-w-[300px] mx-auto md:ml-auto overflow-hidden rounded-3xl border border-border shadow-xl"
+            >
+              <img 
+                src="/attached_assets/stock_images/professional_portrai_8d27b8e4.jpg" 
+                alt="Raheem Shanti" 
+                className="w-full h-full object-cover"
+              />
+            </motion.div>
+
+            {/* Aesthetic decorative code element - Now smaller and rectangular */}
+            <motion.div 
+              initial={{ opacity: 0, x: 20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8, delay: 0.2 }}
+              className="relative w-full max-w-[300px] mx-auto md:ml-auto"
+            >
+              <div className="bg-card border border-border rounded-2xl shadow-lg p-6 flex flex-col gap-4">
+                <div className="flex items-center gap-4">
+                  <div className="w-10 h-10 rounded-full bg-muted flex items-center justify-center shrink-0">
+                    <Code2 className="w-5 h-5 text-foreground" />
+                  </div>
+                  <div className="space-y-1.5 w-full">
+                    <div className="h-1.5 w-3/4 bg-muted rounded-full" />
+                    <div className="h-1.5 w-1/2 bg-muted rounded-full" />
+                  </div>
                 </div>
-                <div className="space-y-2">
-                  <div className="h-2 w-3/4 bg-muted rounded-full" />
-                  <div className="h-2 w-1/2 bg-muted rounded-full" />
+                <div className="space-y-2 text-xs font-mono text-muted-foreground">
+                  <p>&gt; const dev = "Raheem";</p>
+                  <p>&gt; dev.status = "Ready";</p>
+                  <p className="animate-pulse">&gt; _</p>
                 </div>
               </div>
-              <div className="space-y-4 text-sm font-mono text-muted-foreground">
-                <p>&gt; const developer = "Raheem";</p>
-                <p>&gt; developer.location = "Arkansas";</p>
-                <p>&gt; developer.status = "Ready to work";</p>
-                <p className="animate-pulse">&gt; _</p>
-              </div>
-            </div>
+            </motion.div>
           </div>
         </div>
       </Section>
