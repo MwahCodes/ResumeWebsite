@@ -96,13 +96,13 @@ export default function Home() {
             </div>
           </div>
           
-          <div className="md:col-span-5 flex flex-col gap-6">
+          <div className="md:col-span-5 flex flex-col gap-4">
             {/* Portrait Image */}
             <motion.div 
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.8 }}
-              className="relative aspect-[4/5] w-full max-w-[300px] mx-auto md:ml-auto overflow-hidden rounded-3xl border border-border shadow-xl"
+              className="relative aspect-[4/5] w-full max-w-[240px] mx-auto md:ml-auto overflow-hidden rounded-3xl border border-border shadow-xl"
             >
               <img 
                 src="/attached_assets/stock_images/professional_portrai_8d27b8e4.jpg" 
@@ -116,19 +116,19 @@ export default function Home() {
               initial={{ opacity: 0, x: 20 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              className="relative w-full max-w-[300px] mx-auto md:ml-auto"
+              className="relative w-full max-w-[240px] mx-auto md:ml-auto"
             >
-              <div className="bg-card border border-border rounded-2xl shadow-lg p-6 flex flex-col gap-4">
-                <div className="flex items-center gap-4">
-                  <div className="w-10 h-10 rounded-full bg-muted flex items-center justify-center shrink-0">
-                    <Code2 className="w-5 h-5 text-foreground" />
+              <div className="bg-card border border-border rounded-2xl shadow-lg p-4 flex flex-col gap-3">
+                <div className="flex items-center gap-3">
+                  <div className="w-8 h-8 rounded-full bg-muted flex items-center justify-center shrink-0">
+                    <Code2 className="w-4 h-4 text-foreground" />
                   </div>
-                  <div className="space-y-1.5 w-full">
-                    <div className="h-1.5 w-3/4 bg-muted rounded-full" />
-                    <div className="h-1.5 w-1/2 bg-muted rounded-full" />
+                  <div className="space-y-1 w-full">
+                    <div className="h-1 w-3/4 bg-muted rounded-full" />
+                    <div className="h-1 w-1/2 bg-muted rounded-full" />
                   </div>
                 </div>
-                <div className="space-y-2 text-xs font-mono text-muted-foreground">
+                <div className="space-y-1.5 text-[10px] font-mono text-muted-foreground">
                   <p>&gt; const dev = "Raheem";</p>
                   <p>&gt; dev.status = "Ready";</p>
                   <p className="animate-pulse">&gt; _</p>

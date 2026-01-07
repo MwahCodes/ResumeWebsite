@@ -25,7 +25,7 @@ export function Section({ id, children, className, title }: SectionProps) {
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
             viewport={{ once: true, margin: "-100px" }}
-            className="text-4xl md:text-6xl lg:text-7xl font-bold mb-16 text-primary tracking-tighter"
+            className="text-4xl md:text-6xl lg:text-7xl font-bold mb-8 text-primary tracking-tighter"
           >
             {title}
             <span className="text-accent">.</span>
