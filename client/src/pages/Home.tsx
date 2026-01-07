@@ -303,7 +303,7 @@ export default function Home() {
       </Section>
 
       {/* FOOTER */}
-      <footer className="py-12 md:py-24 bg-muted/30 border-t border-border mt-24">
+      <footer id="footer" className="py-12 md:py-24 bg-muted/30 border-t border-border mt-24">
         <div className="max-w-7xl mx-auto px-6 md:px-12 flex flex-col md:flex-row justify-between items-center gap-8">
           <div>
             <h2 className="text-2xl font-display font-bold text-primary mb-2">Raheem Shanti</h2>

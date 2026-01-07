@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 
 export function ScrollBorders() {
   const [currentSectionIndex, setCurrentSectionIndex] = useState(0);
-  const sections = ["hello", "about", "resume", "skills", "projects"];
+  const sections = ["hello", "about", "resume", "education", "skills", "projects", "footer"];
 
   useEffect(() => {
     const handleScroll = () => {
