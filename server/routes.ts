@@ -84,10 +84,6 @@ export async function registerRoutes(
       category: "Libraries and Frameworks",
       items: "JSON, Matplotlib, NumPy, React, Java Swing, PostgreSQL, MySQL"
     });
-    await storage.createSkill({
-      category: "Technical Skills",
-      items: "Object-Oriented Programming, Code Review, Full-Stack Programming, Agile Development"
-    });
   }
 
   if ((await storage.getProjects()).length === 0) {

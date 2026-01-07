@@ -141,60 +141,61 @@ export default function Home() {
 
       {/* RESUME SECTION */}
       <Section id="resume" title="Experience">
-        <div className="space-y-16">
-          <div className="space-y-8">
-            <h3 className="text-2xl font-bold flex items-center gap-3">
-              <Briefcase className="w-6 h-6 text-accent" />
-              Work History
-            </h3>
-            
-            <div className="space-y-12 pl-4 border-l-2 border-border/50">
-              {experiences?.map((exp, idx) => (
-                <motion.div 
-                  key={exp.id}
-                  initial={{ opacity: 0, x: -20 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  transition={{ delay: idx * 0.1 }}
-                  viewport={{ once: true }}
-                  className="relative pl-8"
-                >
-                  <div className="absolute -left-[9px] top-2 w-4 h-4 rounded-full bg-background border-2 border-accent" />
-                  <div className="flex flex-col md:flex-row md:items-baseline md:justify-between mb-2">
-                    <h4 className="text-xl font-bold text-foreground">{exp.role}</h4>
-                    <span className="font-mono text-sm text-muted-foreground bg-muted px-3 py-1 rounded-full">{exp.duration}</span>
-                  </div>
-                  <div className="flex items-center gap-2 mb-4 text-muted-foreground">
-                    <span className="font-medium text-foreground">{exp.company}</span>
-                    <span>•</span>
-                    <span className="text-sm">{exp.location}</span>
-                  </div>
-                  <p className="text-muted-foreground whitespace-pre-line leading-relaxed">
-                    {exp.description}
-                  </p>
-                </motion.div>
-              ))}
-            </div>
-          </div>
-
-          <div className="space-y-8">
-            <h3 className="text-2xl font-bold flex items-center gap-3">
-              <GraduationCap className="w-6 h-6 text-accent" />
-              Education
-            </h3>
-            
-            <div className="grid gap-6 md:grid-cols-2">
-              {education?.map((edu) => (
-                <div key={edu.id} className="group p-6 rounded-2xl bg-card border border-border hover:border-accent/50 transition-colors shadow-sm">
-                  <h4 className="text-lg font-bold mb-1">{edu.school}</h4>
-                  <p className="text-accent font-medium mb-4">{edu.degree}</p>
-                  <div className="flex justify-between text-sm text-muted-foreground font-mono">
-                    <span>{edu.duration}</span>
-                    <span>{edu.location}</span>
-                  </div>
-                  {edu.gpa && <p className="mt-4 text-sm font-medium">GPA: {edu.gpa}</p>}
+        <div className="space-y-8">
+          <h3 className="text-2xl font-bold flex items-center gap-3">
+            <Briefcase className="w-6 h-6 text-accent" />
+            Work History
+          </h3>
+          
+          <div className="space-y-12 pl-4 border-l-2 border-border/50">
+            {experiences?.map((exp, idx) => (
+              <motion.div 
+                key={exp.id}
+                initial={{ opacity: 0, x: -20 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                transition={{ delay: idx * 0.1 }}
+                viewport={{ once: true }}
+                className="relative pl-8"
+              >
+                <div className="absolute -left-[9px] top-2 w-4 h-4 rounded-full bg-background border-2 border-accent" />
+                <div className="flex flex-col md:flex-row md:items-baseline md:justify-between mb-2">
+                  <h4 className="text-xl font-bold text-foreground">{exp.role}</h4>
+                  <span className="font-mono text-sm text-muted-foreground bg-muted px-3 py-1 rounded-full">{exp.duration}</span>
                 </div>
-              ))}
-            </div>
+                <div className="flex items-center gap-2 mb-4 text-muted-foreground">
+                  <span className="font-medium text-foreground">{exp.company}</span>
+                  <span>•</span>
+                  <span className="text-sm">{exp.location}</span>
+                </div>
+                <p className="text-muted-foreground whitespace-pre-line leading-relaxed">
+                  {exp.description}
+                </p>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </Section>
+
+      {/* EDUCATION SECTION */}
+      <Section id="education" title="Education">
+        <div className="space-y-8">
+          <h3 className="text-2xl font-bold flex items-center gap-3">
+            <GraduationCap className="w-6 h-6 text-accent" />
+            Academic Background
+          </h3>
+          
+          <div className="grid gap-6 md:grid-cols-2">
+            {education?.map((edu) => (
+              <div key={edu.id} className="group p-6 rounded-2xl bg-card border border-border hover:border-accent/50 transition-colors shadow-sm">
+                <h4 className="text-lg font-bold mb-1">{edu.school}</h4>
+                <p className="text-accent font-medium mb-4">{edu.degree}</p>
+                <div className="flex justify-between text-sm text-muted-foreground font-mono">
+                  <span>{edu.duration}</span>
+                  <span>{edu.location}</span>
+                </div>
+                {edu.gpa && <p className="mt-4 text-sm font-medium">GPA: {edu.gpa}</p>}
+              </div>
+            ))}
           </div>
         </div>
       </Section>
