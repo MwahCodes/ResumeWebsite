@@ -1,7 +1,7 @@
 import { Section } from "@/components/Section";
 import { ScrollBorders } from "@/components/ScrollBorders";
 import { ThemeToggle } from "@/components/ThemeToggle";
-import { useExperience, useEducation, useSkills, useProjects } from "@/hooks/use-resume";
+import { experiences, education, skills, projects } from "@/data/resumeData";
 import { motion } from "framer-motion";
 import { 
   Github, 
@@ -18,11 +18,6 @@ import {
 import { useState } from "react";
 
 export default function Home() {
-  const { data: experiences } = useExperience();
-  const { data: education } = useEducation();
-  const { data: skills } = useSkills();
-  const { data: projects } = useProjects();
-  
   const [hoveredProject, setHoveredProject] = useState<number | null>(null);
   const [isResumeOpen, setIsResumeOpen] = useState(false);
 
