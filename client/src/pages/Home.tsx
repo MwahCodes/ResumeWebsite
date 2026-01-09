@@ -24,11 +24,37 @@ export default function Home() {
   const { data: projects } = useProjects();
   
   const [hoveredProject, setHoveredProject] = useState<number | null>(null);
+  const [isResumeOpen, setIsResumeOpen] = useState(false);
 
   return (
     <div className="bg-background min-h-screen text-foreground selection:bg-accent/20 selection:text-primary">
       <ThemeToggle />
       <ScrollBorders />
+
+      {isResumeOpen && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-sm p-4"
+          onClick={() => setIsResumeOpen(false)}
+        >
+          <div
+            className="relative w-full max-w-5xl max-h-[90vh] bg-background/90 rounded-2xl shadow-2xl overflow-hidden border border-border"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              onClick={() => setIsResumeOpen(false)}
+              className="absolute top-3 right-3 px-3 py-1.5 text-sm font-medium rounded-full bg-background/80 border border-border hover:bg-muted transition-colors"
+            >
+              Close
+            </button>
+            <iframe
+              src="/Raheem%20Shanti%20Resume.pdf"
+              title="Raheem Shanti Resume"
+              className="w-full h-[90vh] max-h-[calc(90vh-1rem)]"
+              style={{ objectFit: "contain" }}
+            />
+          </div>
+        </div>
+      )}
       
       {/* HERO SECTION */}
       <Section id="hello" className="flex items-center justify-center">
@@ -62,7 +88,7 @@ export default function Home() {
             <a href="https://github.com/MwahCodes" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full hover:bg-muted transition-colors">
               <Github className="w-6 h-6" />
             </a>
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full hover:bg-muted transition-colors">
+            <a href="https://www.linkedin.com/in/raheem-shanti-a56915236/" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full hover:bg-muted transition-colors">
               <Linkedin className="w-6 h-6" />
             </a>
             <a href="mailto:raheemtoo@gmail.com" className="p-3 rounded-full hover:bg-muted transition-colors">
@@ -77,17 +103,15 @@ export default function Home() {
         <div className="grid md:grid-cols-12 gap-12 items-center">
           <div className="md:col-span-7 space-y-6 text-lg md:text-xl text-muted-foreground leading-relaxed">
             <p>
-              I am a passionate developer with a strong foundation in modern web technologies. 
-              My journey involves solving complex problems through elegant code and intuitive design.
-            </p>
-            <p>
-              With experience in both frontend and backend development, I enjoy bridging the gap 
-              between engineering and design to build products that are not just functional, 
-              but delightful to use.
+              I'm a student of computer science and software engineer. 
+              I like creating thoughtful, reliable programs and resolving practical issues. 
+              I enjoy working on projects that have a significant influence on how people use 
+              technology on a daily basis. I enjoy working across the stack, from creating secure, 
+              clean user interfaces to developing the backend logic that supports them.
             </p>
             <div className="pt-8">
               <button 
-                onClick={() => window.open("/resume.pdf", "_blank")}
+                onClick={() => window.open("/Raheem%20Shanti%20Resume.pdf", "_blank")}
                 className="inline-flex items-center gap-2 px-8 py-4 bg-primary text-primary-foreground rounded-full hover:bg-primary/90 transition-all hover:scale-105 active:scale-95 font-medium"
               >
                 <Download className="w-5 h-5" />
@@ -102,13 +126,17 @@ export default function Home() {
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.8 }}
-              className="relative aspect-[4/5] w-full max-w-[240px] mx-auto md:ml-auto overflow-hidden rounded-3xl border border-border shadow-xl"
+              className="relative aspect-[4/5] w-full max-w-[300px] mx-auto md:ml-auto overflow-hidden rounded-3xl border border-border shadow-xl cursor-pointer group"
+              onClick={() => setIsResumeOpen(true)}
             >
-              <img 
-                src="/attached_assets/stock_images/professional_portrai_8d27b8e4.jpg" 
-                alt="Raheem Shanti" 
-                className="w-full h-full object-cover"
+              <img
+                src="/ResumeImage.png"
+                alt="Raheem Shanti Resume preview"
+                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
+              <div className="absolute inset-0 bg-black/25 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-sm font-medium text-primary-foreground tracking-wide">
+                Tap to view resume
+              </div>
             </motion.div>
 
             {/* Aesthetic decorative code element - Now smaller and rectangular */}
@@ -307,7 +335,6 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-6 md:px-12 flex flex-col md:flex-row justify-between items-center gap-8">
           <div>
             <h2 className="text-2xl font-display font-bold text-primary mb-2">Raheem Shanti</h2>
-            <p className="text-muted-foreground">Building the web, one pixel at a time.</p>
           </div>
           
           <div className="flex flex-col gap-4 md:items-end">
@@ -320,14 +347,14 @@ export default function Home() {
               <Phone className="w-4 h-4" />
             </a>
             <div className="flex items-center gap-3 text-muted-foreground">
-              <span>Bentonville, AR</span>
+              <span>Fayetteville, AR</span>
               <MapPin className="w-4 h-4" />
             </div>
             <div className="flex gap-4 mt-2">
               <a href="https://github.com/MwahCodes" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors">
                 <Github className="w-5 h-5" />
               </a>
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors">
+              <a href="https://linkedin.com/in/raheem-shanti-a56915236/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors">
                 <Linkedin className="w-5 h-5" />
               </a>
               <a href="https://rshanti.com" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors">

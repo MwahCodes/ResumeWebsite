@@ -35,22 +35,17 @@ export async function registerRoutes(
       role: "Software Engineer Intern",
       duration: "May 2025 – August 2025",
       location: "Olathe, KS",
-      description: JSON.stringify([
-        "Implemented a PIN-based UI to start the vehicle’s engine and manage related security features.",
-        "Contributed to backend interface development for shared Garmin products.",
-        "Resolved a reported bug allowing certain products to dynamically adjust data availability based on supported communication protocols.",
-        "Collaborated closely with teammates to ensure clean, reviewed code and solid implementations."
-      ])
+      description:
+        "During my internship as a software engineer at Garmin, I worked on front-end and back-end development for a sizable codebase that supported several products. One of my responsibilities was to implement a secure PIN-based user interface to manage vehicle engine startup and associated security features. My sole obligation was to integrate a PIN-based system for an unreleased product, guaranteeing safe access and a seamless user experience. I was also tasked with  fixing a reported defect that allowed some devices to dynamically adjust data availability based on supported communication protocols, and worked on backend interfaces used by several Garmin products. In order to ensure clean, dependable, and maintainable implementations, I also worked closely with teammates through code reviews and iterative development."
+      
     });
     await storage.createExperience({
       company: "MangoDev",
       role: "Web Development Intern",
       duration: "May 2023 – August 2023",
       location: "Fayetteville, AR",
-      description: JSON.stringify([
-        "Built user interfaces using modern JavaScript frameworks, HTML5, and CSS",
-        "Developed custom themes in collaboration with developers and clients to meet specific requirements."
-      ])
+      description:
+        "During my internship at MangoDev, I worked on creating user-friendly and responsive web interfaces using HTML5, CSS, and modern JavaScript frameworks like React. Throughout the development process, I worked closely with developers and clients to convert design objectives into useful front-end implementations while maintaining consistency, usability, and compliance with project specifications."
     });
   }
 
@@ -58,13 +53,13 @@ export async function registerRoutes(
     await storage.createEducation({
       school: "University of Arkansas",
       degree: "B.S. Computer Science & Minor in Mathematics",
-      duration: "Aug. 2023 – May 2026",
+      duration: "Aug. 2023 – Dec. 2026",
       location: "Fayetteville, AR",
       gpa: "3.7"
     });
     await storage.createEducation({
       school: "Northwest Arkansas Community College",
-      degree: "Bachelor of Science in Computer Science - Transfer",
+      degree: "Transfer Coursework",
       duration: "Aug. 2022 – May 2023",
       location: "Bentonville, AR",
       gpa: "4.0"
