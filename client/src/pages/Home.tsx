@@ -42,7 +42,7 @@ export default function Home() {
               Close
             </button>
             <iframe
-              src="/Raheem%20Shanti%20Resume.pdf"
+              src="/Raheem_Shanti_Resume_1_26.pdf"
               title="Raheem Shanti Resume"
               className="w-full h-[90vh] max-h-[calc(90vh-1rem)]"
               style={{ objectFit: "contain" }}
@@ -106,7 +106,7 @@ export default function Home() {
             </p>
             <div className="pt-8">
               <button 
-                onClick={() => window.open("/Raheem%20Shanti%20Resume.pdf", "_blank")}
+                onClick={() => window.open("/Raheem_Shanti_Resume_1_26.pdf", "_blank")}
                 className="inline-flex items-center gap-2 px-8 py-4 bg-primary text-primary-foreground rounded-full hover:bg-primary/90 transition-all hover:scale-105 active:scale-95 font-medium"
               >
                 <Download className="w-5 h-5" />

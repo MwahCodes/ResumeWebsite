@@ -1,6 +1,15 @@
 export const experiences = [
   {
     id: 1,
+    company: "Walmart",
+    role: "Software Engineer Intern",
+    duration: "May 2026 – August 2026",
+    location: "Bentonville, AR",
+    description:
+      "At Walmart I worked across backend and frontend services to improve reliability and security. I enhanced six production services (Spring Boot APIs, Next.js/Fastify, Dialogflow IVR) to help secure voice routing for 4,700+ stores (~5M daily calls). I repaired 348 legacy unit tests across Node.js and TypeScript, raising test coverage from ~40% to over 90% and restoring confidence in CI pipelines. I eliminated 184 third-party vulnerabilities and resolved blocked outbound integrations by configuring strict SSL/TLS trust chains. I also authored local and cloud-based testing scripts—including simulated conversation replays and API smoke tests—and documentation used by developer and SRE teams to validate deployments and speed up safe rollouts. These improvements collectively boosted system reliability and reduced deployment friction for cross-team releases."
+  },
+  {
+    id: 2,
     company: "Garmin",
     role: "Software Engineer Intern",
     duration: "May 2025 – August 2025",
@@ -9,7 +18,7 @@ export const experiences = [
       "During my internship as a software engineer at Garmin, I worked on front-end and back-end development for a sizable codebase that supported several products. One of my responsibilities was to implement a secure PIN-based user interface to manage vehicle engine startup and associated security features. My sole obligation was to integrate a PIN-based system for an unreleased product, guaranteeing safe access and a seamless user experience. I was also tasked with  fixing a reported defect that allowed some devices to dynamically adjust data availability based on supported communication protocols, and worked on backend interfaces used by several Garmin products. In order to ensure clean, dependable, and maintainable implementations, I also worked closely with teammates through code reviews and iterative development."
   },
   {
-    id: 2,
+    id: 3,
     company: "MangoDev",
     role: "Web Development Intern",
     duration: "May 2023 – August 2023",
@@ -47,12 +56,12 @@ export const skills = [
   {
     id: 2,
     category: "Developer Tools",
-    items: "Git, Gerrit, Jira, Azure DevOps, Node, Eclipse, PyCharm, VS Code, WSL, MS Office"
+    items: "Git, Gerrit, Jira, Azure DevOps, Node, Eclipse, PyCharm, VS Code, WSL, MS Office, Snyk, Docker, Kubernetes, Looper, Concord"
   },
   {
     id: 3,
     category: "Libraries and Frameworks",
-    items: "JSON, Matplotlib, NumPy, React, Java Swing, PostgreSQL, MySQL"
+    items: "JSON, Matplotlib, NumPy, React, Java Swing, PostgreSQL, MySQL, Dialogflow"
   }
 ];
 
